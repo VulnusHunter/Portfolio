@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Vinith Athikesavan — M.E. CSE (Cybersecurity) student specializing in Linux, Intrusion Detection Systems, AI/ML for threat detection, and IEEE-published network anomaly research."
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- ===== ICONS ===== -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <title>Vinith Athikesavan | Cybersecurity Portfolio</title>
+  </head>
+  <body>
+    <!--===== HEADER =====-->
+    <header class="l-header">
+      <nav class="nav bd-grid">
+        <a href="#home" class="nav__logo">Vinith<span>.sec</span></a>
+
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
+            <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+            <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+            <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+            <li class="nav__item"><a href="#research" class="nav__link">Research</a></li>
+            <li class="nav__item"><a href="#credentials" class="nav__link">Credentials</a></li>
+            <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+          </ul>
+        </div>
+
+        <button
+          type="button"
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation menu"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+
+    <main class="l-main">
+      <!--===== HOME =====-->
+      <section class="home-section" id="home">
+        <canvas id="cyber-canvas" class="home__canvas" aria-hidden="true"></canvas>
+
+        <div class="home bd-grid">
+          <div class="home__content">
+            <div class="home__badge">
+              <span class="home__badge-dot"></span>
+              M.E. CSE (Cybersecurity) &bull; Threat Detection &amp; AI/ML
+            </div>
+
+            <h1 class="home__title">
+              Hi, I'm <br />
+              <span class="home__title-color">Vinith Athikesavan</span>
+            </h1>
+
+            <div class="home__terminal" aria-live="polite">
+              <span class="home__terminal-prompt">&gt;_</span>
+              <span id="typed-role" class="home__terminal-text">Intrusion Detection Systems</span>
+              <span class="home__terminal-cursor" aria-hidden="true"></span>
+            </div>
+
+            <p class="home__description">
+              Cybersecurity specialist &amp; IEEE-published researcher with
+              hands-on experience in Linux, intrusion detection systems, Python,
+              and AI/ML for network anomaly and threat detection.
+            </p>
+
+            <div class="home__actions">
+              <a
+                href="Vinith_Athikesavan_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button"
+              >
+                <i class="bx bx-file"></i> View Resume
+              </a>
+              <a href="#projects" class="button button--outline">
+                <i class="bx bx-code-alt"></i> View Projects
+              </a>
+            </div>
+
+            <div class="home__social">
+              <a
+                href="https://www.linkedin.com/in/14vinith"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="home__social-icon"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+              >
+                <i class="bx bxl-linkedin"></i>
+              </a>
+              <a
+                href="https://github.com/VulnusHunter"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="home__social-icon"
+                aria-label="GitHub"
+                title="GitHub"
+              >
+                <i class="bx bxl-github"></i>
+              </a>
+              <a
+                href="mailto:vinithv1414@gmail.com"
+                class="home__social-icon"
+                aria-label="Email"
+                title="Email"
+              >
+                <i class="bx bx-envelope"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="home__img-wrap">
+            <div class="home__img-frame">
+              <div class="home__img-scan" aria-hidden="true"></div>
+              <img src="1.jpg" alt="Portrait of Vinith Athikesavan" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--===== ABOUT =====-->
+      <section class="about section section-alt" id="about">
+        <div class="bd-grid">
+          <h2 class="section-title">About <span>Me</span></h2>
+
+          <div class="about__container">
+            <div class="about__img" data-reveal>
+              <img src="12.jpg" alt="Vinith Athikesavan" />
+            </div>
+
+            <div class="about__content" data-reveal>
+              <h3 class="about__subtitle">
+                Securing Networks with <span>AI/ML &amp; Linux</span>
+              </h3>
+              <p class="about__text">
+                M.E. CSE student specializing in Cybersecurity with hands-on
+                experience in Linux, intrusion detection systems, and
+                IEEE-published research in network anomaly detection. Proficient
+                in Python and AI/ML for cybersecurity, with a strong interest in
+                threat detection and secure software development.
+              </p>
+
+              <div class="about__highlights">
+                <div class="about__stat" data-spotlight>
+                  <span class="about__stat-label">Current Degree</span>
+                  <span class="about__stat-value">M.E. CSE (Cybersecurity)</span>
+                </div>
+                <div class="about__stat" data-spotlight>
+                  <span class="about__stat-label">Publications</span>
+                  <span class="about__stat-value">IEEE ADICS &amp; IGI Global (2024)</span>
+                </div>
+                <div class="about__stat" data-spotlight>
+                  <span class="about__stat-label">Certifications</span>
+                  <span class="about__stat-value">Security+, ISC2 CC, eJPT</span>
+                </div>
+                <div class="about__stat" data-spotlight>
+                  <span class="about__stat-label">Core Focus</span>
+                  <span class="about__stat-value">Threat Detection &amp; Secure Dev</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--===== SKILLS =====-->
+      <section class="skills section" id="skills">
+        <div class="bd-grid">
+          <h2 class="section-title">Technical <span>Skills</span></h2>
+          <p class="section-subtitle">
+            Core competencies across security operations, network traffic
+            analysis, offensive &amp; defensive tooling, and programming.
+          </p>
+
+          <div class="skills__container">
+            <div class="skills__groups">
+              <div class="skill-group" data-reveal data-spotlight>
+                <div class="skill-group__header">
+                  <span class="skill-group__icon"><i class="bx bx-shield-quarter"></i></span>
+                  <h3 class="skill-group__title">Cybersecurity</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag">Network Security</span>
+                  <span class="tag">IDS / IPS</span>
+                  <span class="tag">Threat Detection</span>
+                  <span class="tag">Log Analysis</span>
+                  <span class="tag">Vulnerability Assessment</span>
+                  <span class="tag">Risk Assessment</span>
+                  <span class="tag">Incident Response</span>
+                  <span class="tag">SOC Monitoring</span>
+                </div>
+              </div>
+
+              <div class="skill-group" data-reveal data-spotlight>
+                <div class="skill-group__header">
+                  <span class="skill-group__icon"><i class="bx bx-network-chart"></i></span>
+                  <h3 class="skill-group__title">Networking</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag">TCP/IP</span>
+                  <span class="tag">OSI Model</span>
+                  <span class="tag">DNS</span>
+                  <span class="tag">HTTP/HTTPS</span>
+                  <span class="tag">Network Traffic Analysis</span>
+                </div>
+              </div>
+
+              <div class="skill-group" data-reveal data-spotlight>
+                <div class="skill-group__header">
+                  <span class="skill-group__icon"><i class="bx bx-terminal"></i></span>
+                  <h3 class="skill-group__title">Tools &amp; Platforms</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag">Wireshark</span>
+                  <span class="tag">Nmap</span>
+                  <span class="tag">Metasploit</span>
+                  <span class="tag">Burp Suite</span>
+                  <span class="tag">ELK Stack</span>
+                  <span class="tag">Splunk</span>
+                  <span class="tag">Snort</span>
+                  <span class="tag">Security Onion</span>
+                  <span class="tag">Linux</span>
+                  <span class="tag">Git</span>
+                </div>
+              </div>
+
+              <div class="skill-group" data-reveal data-spotlight>
+                <div class="skill-group__header">
+                  <span class="skill-group__icon"><i class="bx bx-code-curly"></i></span>
+                  <h3 class="skill-group__title">Programming</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag">Python</span>
+                  <span class="tag">Bash</span>
+                  <span class="tag">SQL</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="skills__visual" data-reveal>
+              <img
+                src="assets/cyber-skills.jpg"
+                alt="Cybersecurity network defense and anomaly detection visualization"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--===== PROJECTS =====-->
+      <section class="projects section section-alt" id="projects">
+        <div class="bd-grid">
+          <h2 class="section-title">Featured <span>Projects</span></h2>
+          <p class="section-subtitle">
+            Hands-on systems built for real-time intrusion detection, computer
+            vision surveillance, and digital forensics.
+          </p>
+
+          <div class="projects__grid">
+            <!-- Project 1 -->
+            <article class="project-card" data-reveal data-spotlight>
+              <div class="project-card__media">
+                <img
+                  src="assets/project-ids.jpg"
+                  alt="Network Guardian ML-based Intrusion Detection System"
+                />
+                <span class="project-card__metric">90.3% Accuracy</span>
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Network Guardian</h3>
+                <p class="project-card__desc">
+                  Developed an ML-based Intrusion Detection System on Linux
+                  using the CICIDS2017 dataset, achieving 90.3% accuracy. Used an
+                  ensemble of Isolation Forest and Autoencoders in Python to
+                  reduce false positives for real-time network threat detection.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">Python</span>
+                  <span class="tag">Scikit-learn</span>
+                  <span class="tag">Linux</span>
+                  <span class="tag">Isolation Forest</span>
+                  <span class="tag">Autoencoders</span>
+                </div>
+                <div class="project-card__footer">
+                  <a
+                    href="https://github.com/VulnusHunter"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-card__link"
+                  >
+                    <i class="bx bxl-github"></i> View on GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card" data-reveal data-spotlight>
+              <div class="project-card__media">
+                <img
+                  src="assets/project-anpr.jpg"
+                  alt="Automatic Number Plate Recognition system"
+                />
+                <span class="project-card__metric">96% @ 30 FPS</span>
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">
+                  Automatic Number Plate Recognition (ANPR)
+                </h3>
+                <p class="project-card__desc">
+                  Developed a real-time ANPR system using OpenCV and Python,
+                  achieving 96% detection accuracy at 30 FPS. Trained on a
+                  combined dataset of 12,000 images and tested on real
+                  surveillance footage.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">Python</span>
+                  <span class="tag">OpenCV</span>
+                </div>
+                <div class="project-card__footer">
+                  <a
+                    href="https://github.com/VulnusHunter"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-card__link"
+                  >
+                    <i class="bx bxl-github"></i> View on GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card" data-reveal data-spotlight>
+              <div class="project-card__media">
+                <img
+                  src="assets/project-osint.jpg"
+                  alt="Fetcher Digital Forensics and OSINT Tool"
+                />
+                <span class="project-card__metric">Forensics &amp; OSINT</span>
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Fetcher</h3>
+                <p class="project-card__desc">
+                  Developed a Python-based digital forensics tool that extracts
+                  image metadata and performs username enumeration across public
+                  platforms. Automated the collection of publicly available
+                  information to assist basic OSINT investigations.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">Python</span>
+                  <span class="tag">OSINT</span>
+                </div>
+                <div class="project-card__footer">
+                  <a
+                    href="https://github.com/VulnusHunter"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-card__link"
+                  >
+                    <i class="bx bxl-github"></i> View on GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="projects__cta">
+            <a
+              href="https://github.com/VulnusHunter"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button--outline"
+            >
+              <i class="bx bxl-github"></i> Explore More on GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!--===== RESEARCH & LEADERSHIP =====-->
+      <section class="section" id="research">
+        <div class="bd-grid">
+          <h2 class="section-title">Publications &amp; <span>Achievements</span></h2>
+
+          <div class="dual-grid">
+            <!-- Papers Published -->
+            <div>
+              <h3 class="panel-heading">
+                <i class="bx bx-book-open"></i> Papers Published
+              </h3>
+              <div class="card-stack">
+                <article class="info-card" data-reveal data-spotlight>
+                  <span class="info-card__meta">IEEE ADICS &bull; 2024</span>
+                  <h4 class="info-card__title">
+                    "An Ensemble Framework for Network Anomaly Detection Using
+                    Isolation Forest and Autoencoders."
+                  </h4>
+                  <p class="info-card__desc">
+                    IEEE International Conference on Advances in Data Engineering
+                    and Intelligent Computing Systems (ADICS), 2024.
+                  </p>
+                </article>
+
+                <article class="info-card" data-reveal data-spotlight>
+                  <span class="info-card__meta">IGI Global &bull; 2024</span>
+                  <h4 class="info-card__title">
+                    "Enhancing Cloud and IoT Security: Leveraging IoT Technology
+                    for Multi-Factor User Authentication."
+                  </h4>
+                  <p class="info-card__desc">
+                    In <em>Emerging Technologies for Securing the Cloud and IoT</em>,
+                    pp. 258–282. IGI Global, 2024.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <!-- Leadership & Achievements -->
+            <div>
+              <h3 class="panel-heading">
+                <i class="bx bx-trophy"></i> Leadership &amp; Achievements
+              </h3>
+              <div class="card-stack">
+                <article class="info-card" data-reveal data-spotlight>
+                  <span class="info-card__meta">Jun 2022 – Jun 2024</span>
+                  <h4 class="info-card__title">
+                    Vice Lead &amp; Lead — Kruptos Security Club
+                  </h4>
+                  <p class="info-card__desc">
+                    Organized BreakSec V3.0, hands-on workshops, and technical
+                    cybersecurity events for students.
+                  </p>
+                </article>
+
+                <article class="info-card" data-reveal data-spotlight>
+                  <span class="info-card__meta">National Level</span>
+                  <h4 class="info-card__title">SIH Finalist Runner</h4>
+                  <p class="info-card__desc">
+                    Smart India Hackathon, organized by the Government of India.
+                  </p>
+                </article>
+
+                <article class="info-card" data-reveal data-spotlight>
+                  <span class="info-card__meta">1st Place &bull; 2024</span>
+                  <h4 class="info-card__title">
+                    Gyan Chan Hackathon Winner 2024 (HITS)
+                  </h4>
+                  <p class="info-card__desc">
+                    Awarded 1st place for developing and demonstrating a Network
+                    Anomaly Detection framework based on behavior pattern.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--===== EDUCATION & CERTIFICATIONS =====-->
+      <section class="section section-alt" id="credentials">
+        <div class="bd-grid">
+          <h2 class="section-title">Education &amp; <span>Certifications</span></h2>
+
+          <div class="dual-grid">
+            <!-- Education -->
+            <div>
+              <h3 class="panel-heading">
+                <i class="bx bxs-graduation"></i> Education
+              </h3>
+              <div class="timeline">
+                <div class="timeline__item" data-reveal data-spotlight>
+                  <span class="timeline__period">2025 – 2027</span>
+                  <h4 class="timeline__school">
+                    Sathyabama Institute of Science &amp; Technology
+                  </h4>
+                  <p class="timeline__degree">M.E. CSE (Cybersecurity)</p>
+                </div>
+
+                <div class="timeline__item" data-reveal data-spotlight>
+                  <span class="timeline__period">2020 – 2024</span>
+                  <h4 class="timeline__school">
+                    Hindustan Institute of Technology &amp; Science
+                  </h4>
+                  <p class="timeline__degree">
+                    B.Tech IT (Cyber Security) &bull; CGPA: 8.67
+                  </p>
+                </div>
+
+                <div class="timeline__item" data-reveal data-spotlight>
+                  <span class="timeline__period">2019 – 2020</span>
+                  <h4 class="timeline__school">
+                    St. Joseph of Cluny Matric Hr. Sec. School
+                  </h4>
+                  <p class="timeline__degree">Higher Secondary (+2) &bull; 76%</p>
+                </div>
+
+                <div class="timeline__item" data-reveal data-spotlight>
+                  <span class="timeline__period">2017 – 2018</span>
+                  <h4 class="timeline__school">
+                    St. Joseph of Cluny Matric Hr. Sec. School
+                  </h4>
+                  <p class="timeline__degree">SSLC (10th) &bull; 87%</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Courses & Certifications -->
+            <div>
+              <h3 class="panel-heading">
+                <i class="bx bx-certification"></i> Courses &amp; Certifications
+              </h3>
+              <div class="card-stack">
+                <article class="info-card" data-reveal data-spotlight>
+                  <span class="info-card__meta">2025</span>
+                  <h4 class="info-card__title">
+                    CompTIA Security+ (SY0-701) &amp; ISC2 CC
+                  </h4>
+                  <p class="info-card__desc">
+                    Industry-recognized foundational &amp; operational security
+                    certifications.
+                  </p>
+                </article>
+
+                <article class="info-card" data-reveal data-spotlight>
+                  <span class="info-card__meta">2024</span>
+                  <h4 class="info-card__title">IBM Cybersecurity &amp; Forensics</h4>
+                  <p class="info-card__desc">
+                    Security operations, threat intelligence, and digital
+                    forensics training.
+                  </p>
+                </article>
+
+                <article class="info-card" data-reveal data-spotlight>
+                  <span class="info-card__meta">2023</span>
+                  <h4 class="info-card__title">
+                    ISO/IEC 27001 Information Security Associate &amp; Ethical
+                    Hacking Essentials
+                  </h4>
+                  <p class="info-card__desc">
+                    Information security management systems &amp; EC-Council
+                    Ethical Hacking Essentials.
+                  </p>
+                </article>
+
+                <article class="info-card" data-reveal data-spotlight>
+                  <span class="info-card__meta">2022</span>
+                  <h4 class="info-card__title">
+                    eLearnSecurity Junior Penetration Tester (eJPT)
+                  </h4>
+                  <p class="info-card__desc">
+                    Practical network &amp; web penetration testing. Credential
+                    ID: <code>74538477166548</code>
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--===== CONTACT =====-->
+      <section class="section" id="contact">
+        <div class="bd-grid">
+          <h2 class="section-title">Connect <span>With Me</span></h2>
+          <p class="section-subtitle">
+            Open to cybersecurity roles, SOC / threat detection opportunities,
+            and research collaborations.
+          </p>
+
+          <div class="contact__grid">
+            <a
+              href="mailto:vinithv1414@gmail.com"
+              class="contact-card"
+              data-reveal
+              data-spotlight
+            >
+              <span class="contact-card__icon"><i class="fa fa-envelope"></i></span>
+              <span class="contact-card__label">Email</span>
+              <span class="contact-card__value">vinithv1414@gmail.com</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/14vinith"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card"
+              data-reveal
+              data-spotlight
+            >
+              <span class="contact-card__icon"><i class="bx bxl-linkedin"></i></span>
+              <span class="contact-card__label">LinkedIn</span>
+              <span class="contact-card__value">linkedin.com/in/14vinith</span>
+            </a>
+
+            <a
+              href="https://github.com/VulnusHunter"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card"
+              data-reveal
+              data-spotlight
+            >
+              <span class="contact-card__icon"><i class="bx bxl-github"></i></span>
+              <span class="contact-card__label">GitHub</span>
+              <span class="contact-card__value">github.com/VulnusHunter</span>
+            </a>
+
+            <a
+              href="Vinith_Athikesavan_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card"
+              data-reveal
+              data-spotlight
+            >
+              <span class="contact-card__icon"><i class="bx bx-file"></i></span>
+              <span class="contact-card__label">Resume</span>
+              <span class="contact-card__value">View / Download PDF</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--===== FOOTER =====-->
+    <footer class="footer">
+      <p class="footer__title">Vinith Athikesavan</p>
+      <p class="footer__tagline">
+        M.E. CSE (Cybersecurity) &bull; Threat Detection &amp; AI/ML
+      </p>
+      <div class="footer__social">
+        <a
+          href="https://www.linkedin.com/in/14vinith"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer__icon"
+          aria-label="LinkedIn"
+        >
+          <i class="bx bxl-linkedin"></i>
+        </a>
+        <a
+          href="https://github.com/VulnusHunter"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer__icon"
+          aria-label="GitHub"
+        >
+          <i class="bx bxl-github"></i>
+        </a>
+        <a
+          href="mailto:vinithv1414@gmail.com"
+          class="footer__icon"
+          aria-label="Email"
+        >
+          <i class="bx bx-envelope"></i>
+        </a>
+      </div>
+      <p class="footer__copy">&copy; 2026 Vinith Athikesavan. All rights reserved.</p>
+    </footer>
+
+    <!--===== MAIN JS =====-->
+    <script src="main.js"></script>
+  </body>
+</html>
